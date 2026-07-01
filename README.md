@@ -3,7 +3,7 @@
 Welcome to my personal portfolio! This is a modern, responsive single-page web application designed to showcase my projects, skills, and professional journey as a Computer Science student at FAST-NUCES Lahore.
 
 ## 🚀 Live Demo
-[Add your deployed Vercel/Netlify link here]
+my-portfolio-beta-khaki-75.vercel.app
 
 ## 🛠 Tech Stack
 * **Frontend**: React.js
