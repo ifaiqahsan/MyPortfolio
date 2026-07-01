@@ -42,14 +42,11 @@ const Projects = () => {
               rel="noopener noreferrer" 
               className="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer block"
             >
-              {/* Image with zoom animation on hover */}
               <img 
                 src={project.image} 
                 alt={project.title} 
                 className="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-105 filter sepia-[.4] brightness-[0.9] contrast-[1.1] grayscale-[0.2]" 
               />
-              
-              {/* Text container: Always visible (removed opacity-0 and group-hover:opacity-100) */}
               <div className="absolute inset-0 bg-gradient-to-t from-[#4a3728]/90 via-[#4a3728]/20 to-transparent p-8 flex flex-col justify-end">
                 <h3 className="text-2xl font-bold text-white">{project.title}</h3>
                 <p className="text-sm text-gray-200 mt-2">{project.description}</p>

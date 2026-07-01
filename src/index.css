@@ -2,7 +2,7 @@
 @import "tailwindcss";
 
 html {
-  scroll-behavior: smooth; /* This is the key for your navigation */
+  scroll-behavior: smooth;
 }
 
 body {

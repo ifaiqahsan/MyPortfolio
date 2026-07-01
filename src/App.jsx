@@ -9,14 +9,12 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="bg-[#FCF9F6] min-h-screen">
-      {/* 1. Container for TopBar and NavBar to sit on top of everything */}
+    <div className="bg-[#FCF9F6] min-h-screen pt-[140px] md:pt-[80px]">
       <div className="fixed top-0 w-full z-50">
         <TopBar />
         <NavBar />
       </div>
       
-      {/* 2. Hero now starts at top-0 because we removed pt-24 */}
       <main>
         <section id="home">
           <Hero />

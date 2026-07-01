@@ -32,8 +32,6 @@ export default function Footer() {
             <FaWhatsapp />
           </a>
         </div>
-
-        {/* Decorative Divider */}
         <div className="h-[1px] w-16 bg-[#A1887F] mx-auto mb-8"></div>
         
         <p className="text-[#D7CCC8] text-xs uppercase tracking-widest font-medium mb-4">
